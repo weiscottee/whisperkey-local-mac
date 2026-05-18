@@ -1,0 +1,31 @@
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.xcscmblueprint
+
+# Swift / macOS
+.swiftpm/
+*.dSYM
+*.app
+*.ipa
+*.pkg
+
+# Local runtime data
+recordings/
+*.m4a
+*.wav
+*.log
+
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.mobileprovision
+
